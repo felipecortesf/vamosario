@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog de Viajes a Río de Janeiro | Vamosario</title>
+  <meta name="description" content="Guías de viaje, tips de seguridad, mejores playas y gastronomía carioca. Todo lo que necesitas saber para tu viaje a Río de Janeiro con Vamosario." />
+  <link rel="canonical" href="https://vamosario.com/blog/" />
+  <meta property="og:title" content="Blog de Viajes a Río de Janeiro | Vamosario" />
+  <meta property="og:description" content="Guías de viaje, tips de seguridad, mejores playas y gastronomía carioca para tu viaje a Río." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌴</text></svg>" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+<div class="aurora"><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
+
+<header class="navbar solid" id="main-navbar">
+  <div class="container">
+    <a href="../" class="logo">
+      <div class="logo-icon">🌴</div>
+      <div class="logo-text"><span class="logo-name">Vamosario</span><span class="logo-sub">Vamos a Río · Tours &amp; Paseos</span></div>
+    </a>
+    <nav class="nav-links" id="nav-links"></nav>
+    <div class="nav-right">
+      <div class="lang-currency" id="lang-currency">
+        <button class="lang-currency-btn" onclick="toggleLangDrop(event)"><span class="lc-current">🇨🇱 CLP$</span><span class="arrow">▼</span></button>
+        <div class="lang-currency-dropdown">
+          <div class="lang-option" data-lang="es" data-currency="CLP" onclick="setLang('es');setCurrency('CLP')"><span class="flag">🇨🇱</span> Español <span class="currency-label">CLP$</span></div>
+          <div class="lang-option" data-lang="pt" data-currency="BRL" onclick="setLang('pt');setCurrency('BRL')"><span class="flag">🇧🇷</span> Português <span class="currency-label">R$</span></div>
+          <div class="lang-option" data-lang="en" data-currency="USD" onclick="setLang('en');setCurrency('USD')"><span class="flag">🇺🇸</span> English <span class="currency-label">US$</span></div>
+        </div>
+      </div>
+      <a href="https://wa.me/56971092149" target="_blank" rel="noopener" class="btn btn-verde btn-sm">WhatsApp</a>
+    </div>
+  </div>
+</header>
+
+<section class="inner-hero">
+  <div class="container">
+    <span class="badge-tag">Blog</span>
+    <h1 class="section-title">Guías de Viaje a Río</h1>
+    <p style="color:var(--text2);margin-top:12px;max-width:560px;">Tips reales, rutas probadas y todo lo que necesitas saber para vivir Río de Janeiro como un local.</p>
+  </div>
+</section>
+
+<div class="inner-content" style="max-width:900px;">
+
+  <div class="blog-grid">
+
+    <article class="blog-card">
+      <div class="blog-card-img-placeholder">🗺️</div>
+      <div class="blog-card-body">
+        <span class="blog-cat">Guía General</span>
+        <h2 class="blog-card-title">Qué ver en Río de Janeiro: 10 lugares imperdibles</h2>
+        <p class="blog-card-excerpt">Desde el Cristo Redentor hasta la Lagoa Rodrigo de Freitas. La guía completa de los imprescindibles de la Cidade Maravilhosa.</p>
+        <div class="blog-card-meta"><span>⏱ 8 min lectura</span></div>
+        <a href="que-ver-en-rio-de-janeiro/" class="blog-card-read-more">Leer artículo <span>→</span></a>
+      </div>
+    </article>
+
+    <article class="blog-card">
+      <div class="blog-card-img-placeholder">🛡️</div>
+      <div class="blog-card-body">
+        <span class="blog-cat">Seguridad</span>
+        <h2 class="blog-card-title">¿Es seguro Río de Janeiro? Tips reales para turistas</h2>
+        <p class="blog-card-excerpt">La verdad sobre la seguridad en Río, sin exageraciones. Qué zonas evitar, cómo moverte y cómo disfrutar sin preocupaciones.</p>
+        <div class="blog-card-meta"><span>⏱ 7 min lectura</span></div>
+        <a href="seguridad-rio-de-janeiro-turistas/" class="blog-card-read-more">Leer artículo <span>→</span></a>
+      </div>
+    </article>
+
+    <article class="blog-card">
+      <div class="blog-card-img-placeholder">📅</div>
+      <div class="blog-card-body">
+        <span class="blog-cat">Planificación</span>
+        <h2 class="blog-card-title">¿Cuándo visitar Río de Janeiro? Guía mes a mes</h2>
+        <p class="blog-card-excerpt">Carnaval, temporada de lluvias, Réveillon y temporada alta. Descubre cuál es el mejor momento para tu viaje según tus prioridades.</p>
+        <div class="blog-card-meta"><span>⏱ 6 min lectura</span></div>
+        <a href="mejor-epoca-visitar-rio/" class="blog-card-read-more">Leer artículo <span>→</span></a>
+      </div>
+    </article>
+
+    <article class="blog-card">
+      <div class="blog-card-img-placeholder">🏘️</div>
+      <div class="blog-card-body">
+        <span class="blog-cat">Cultura</span>
+        <h2 class="blog-card-title">Favelas de Río: guía de turismo responsable</h2>
+        <p class="blog-card-excerpt">¿Vale la pena visitar una favela? Cómo hacerlo de manera ética, qué esperar y por qué puede ser la experiencia más auténtica de tu viaje.</p>
+        <div class="blog-card-meta"><span>⏱ 7 min lectura</span></div>
+        <a href="favelas-rio-turismo-responsable/" class="blog-card-read-more">Leer artículo <span>→</span></a>
+      </div>
+    </article>
+
+    <article class="blog-card">
+      <div class="blog-card-img-placeholder">🍽️</div>
+      <div class="blog-card-body">
+        <span class="blog-cat">Gastronomía</span>
+        <h2 class="blog-card-title">Gastronomía carioca: qué comer en Río de Janeiro</h2>
+        <p class="blog-card-excerpt">Feijoada, açaí, pão de queijo y más. La guía definitiva para comer como un carioca, desde los mejores botequins hasta los clásicos de playa.</p>
+        <div class="blog-card-meta"><span>⏱ 6 min lectura</span></div>
+        <a href="gastronomia-carioca-que-comer-rio/" class="blog-card-read-more">Leer artículo <span>→</span></a>
+      </div>
+    </article>
+
+    <article class="blog-card">
+      <div class="blog-card-img-placeholder">🏖️</div>
+      <div class="blog-card-body">
+        <span class="blog-cat">Playas</span>
+        <h2 class="blog-card-title">Guía de playas de Río de Janeiro: cuál elegir según tu estilo</h2>
+        <p class="blog-card-excerpt">Copacabana, Ipanema, Barra da Tijuca, Prainha y más. Comparativa completa para que elijas la playa perfecta para ti.</p>
+        <div class="blog-card-meta"><span>⏱ 8 min lectura</span></div>
+        <a href="guia-playas-rio-de-janeiro/" class="blog-card-read-more">Leer artículo <span>→</span></a>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="article-cta-box" style="margin-top:56px;">
+    <h3>¿Listo para vivir Río?</h3>
+    <p>Nuestros tours en español te llevan a los mejores lugares con guías latinoamericanos. Reserva directo por WhatsApp, sin complicaciones.</p>
+    <a href="https://wa.me/56971092149?text=Hola!%20Vi%20el%20blog%20de%20Vamosario%20y%20me%20gustar%C3%ADa%20saber%20m%C3%A1s%20sobre%20los%20tours." target="_blank" rel="noopener" class="spin-wa-btn">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.555 4.122 1.524 5.855L.057 23.882l6.204-1.625A11.934 11.934 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.65-.511-5.17-1.402l-.37-.22-3.683.966.983-3.594-.242-.371A10 10 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+      Reservar un tour
+    </a>
+  </div>
+
+</div>
+
+<footer class="footer"><div class="container" id="footer-content"></div></footer>
+
+<script>window.PAGE = 'blog-index';</script>
+<script src="../app.js"></script>
+</body>
+</html>

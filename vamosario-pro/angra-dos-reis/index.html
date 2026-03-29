@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Tour en Río de Janeiro | Vamosario — Tours &amp; Paseos" />
+  <title>Tour | Vamosario</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌴</text></svg>" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+<!-- AURORA -->
+<div class="aurora">
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+</div>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav" id="mobile-nav">
+  <button class="mobile-close" onclick="closeMobileNav()">✕</button>
+  <div id="mobile-nav-links"></div>
+  <div class="mobile-nav-lang">
+    <button onclick="setLang('es');closeMobileNav()" >🇨🇱 ES</button>
+    <button onclick="setLang('pt');closeMobileNav()" >🇧🇷 PT</button>
+    <button onclick="setLang('en');closeMobileNav()" >🇺🇸 EN</button>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<header class="navbar solid" id="main-navbar">
+  <div class="container">
+    <a href="../" class="logo">
+      <div class="logo-icon">🌴</div>
+      <div class="logo-text">
+        <span class="logo-name">Vamosario</span>
+        <span class="logo-sub">Vamos a Río · Tours &amp; Paseos</span>
+      </div>
+    </a>
+    <nav class="nav-links" id="nav-links"></nav>
+    <div class="nav-right">
+      <div class="lang-currency" id="lang-currency">
+        <button class="lang-currency-btn" onclick="toggleLangDrop(event)">
+          <span class="lc-current">🇨🇱 CLP$</span>
+          <span class="arrow">▼</span>
+        </button>
+        <div class="lang-currency-dropdown">
+          <div class="lang-option" data-lang="es" data-currency="CLP" onclick="setLang('es');setCurrency('CLP')">
+            <span class="flag">🇨🇱</span> Español <span class="currency-label">CLP$</span>
+          </div>
+          <div class="lang-option" data-lang="pt" data-currency="BRL" onclick="setLang('pt');setCurrency('BRL')">
+            <span class="flag">🇧🇷</span> Português <span class="currency-label">R$</span>
+          </div>
+          <div class="lang-option" data-lang="en" data-currency="USD" onclick="setLang('en');setCurrency('USD')">
+            <span class="flag">🇺🇸</span> English <span class="currency-label">US$</span>
+          </div>
+        </div>
+      </div>
+      <a href="#" class="btn btn-verde btn-sm" id="nav-book-btn" target="_blank" rel="noopener">Reservar</a>
+      <button class="hamburger" onclick="toggleMobileNav()" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- TOUR HERO -->
+<section class="tour-hero" id="tour-hero">
+  <div class="tour-hero-overlay"></div>
+  <div class="container tour-hero-content" id="tour-hero-content"></div>
+</section>
+
+<!-- TOUR CONTENT -->
+<section class="tour-content">
+  <div class="container" id="tour-main-content"></div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <button class="lightbox-close">✕</button>
+  <img src="" alt="foto" onclick="event.stopPropagation()" />
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container" id="footer-content"></div>
+</footer>
+
+<script>window.PAGE = 'tour'; window.TOUR_SLUG = 'angra-dos-reis';</script>
+<script src="../app.js"></script>
+</body>
+</html>
